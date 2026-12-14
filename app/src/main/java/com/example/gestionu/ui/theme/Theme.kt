@@ -8,26 +8,27 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.unit.dp
 
 private val Couleurs = lightColorScheme(
-    primary = BleuPrincipal,
+    primary = Bleu,
     onPrimary = Blanc,
     primaryContainer = BleuClair,
-    onPrimaryContainer = BleuPrincipal,
-    secondary = Orange,
-    onSecondary = TexteFonce,
+    onPrimaryContainer = Noir,
+    secondary = Noir,
+    onSecondary = Blanc,
     secondaryContainer = BleuClair,
-    onSecondaryContainer = BleuPrincipal,
+    onSecondaryContainer = Noir,
     background = Fond,
-    onBackground = TexteFonce,
+    onBackground = Encre,
     surface = Blanc,
-    onSurface = TexteFonce,
+    onSurface = Encre,
+    surfaceContainer = Blanc,
     error = Rouge,
     onError = Blanc
 )
 
 private val Formes = Shapes(
-    small = RoundedCornerShape(10.dp),
-    medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(24.dp)
+    small = RoundedCornerShape(16.dp),
+    medium = RoundedCornerShape(22.dp),
+    large = RoundedCornerShape(32.dp)
 )
 
 @Composable
